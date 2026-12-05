@@ -48,7 +48,7 @@ printf 'The link expires after five minutes. Your new session lasts 30 days.\n\n
 
 output=$(ssh -t -o ConnectTimeout=10 -- "${login_user}@$1" \
   "${run_as}/etc/profiles/per-user/${service_user}/bin/t3 auth pairing create --base-dir /var/lib/t3code --label $1 --base-url http://\$(tailscale ip -4):3773" |
-  tee /dev/tty | tr -d '\r')
+  tee /dev/tty | tr -d '\r' || true)
 
 pairing_url=$(grep -oE 'https?://[^[:space:]]+/pair#token=[^[:space:]]+' <<<"$output" | head -n 1 || true)
 
