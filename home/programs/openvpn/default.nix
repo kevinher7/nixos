@@ -9,7 +9,7 @@
   mkCmd = name:
     pkgs.writeShellApplication {
       inherit name;
-      text = builtins.replaceStrings ["@openvpn@"] [(lib.getExe pkgs.openvpn)] (builtins.readFile (./. + "/${name}.sh"));
+      text = builtins.replaceStrings ["@openvpn@" "@sed@"] [(lib.getExe pkgs.openvpn) (lib.getExe pkgs.gnused)] (builtins.readFile (./. + "/${name}.sh"));
     };
 in {
   config = lib.mkIf cfg.enable {

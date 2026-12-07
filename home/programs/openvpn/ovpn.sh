@@ -80,7 +80,7 @@ auth_pid=$!
 
 # Drop pins left by an unclean exit. stderr is not suppressed: this is the first
 # sudo call, so hiding it would hide the password prompt and hang silently.
-sudo sed -i '' "\%$OVPN_PIN_BEGIN%,\%$OVPN_PIN_END%d" /etc/hosts || true
+sudo @sed@ -i "\%$OVPN_PIN_BEGIN%,\%$OVPN_PIN_END%d" /etc/hosts || true
 
 # Ignore the pushed full-tunnel redirect + DNS so we coexist with other VPNs.
 rc=0
