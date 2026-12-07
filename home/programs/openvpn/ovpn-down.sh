@@ -16,7 +16,7 @@ fi
 sudo rm -f "$OVPN_PIDFILE"
 
 if grep -q "$OVPN_PIN_BEGIN" /etc/hosts 2>/dev/null; then
-  sudo sed -i '' "\%$OVPN_PIN_BEGIN%,\%$OVPN_PIN_END%d" /etc/hosts
+  sudo @sed@ -i "\%$OVPN_PIN_BEGIN%,\%$OVPN_PIN_END%d" /etc/hosts
   sudo dscacheutil -flushcache
   sudo killall -HUP mDNSResponder 2>/dev/null || true
   echo "🧹 Removed /etc/hosts pins." >&2
