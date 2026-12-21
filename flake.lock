@@ -613,11 +613,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795437597,
-        "narHash": "sha256-iNTSn7GPIIFpqu+XzT5iA/3K+HbEoY7Jl7aWEmH2gNc=",
+        "lastModified": 1797886174,
+        "narHash": "sha256-6QSZScQATz86Dpkd8VfiKQgS+AppfkSfMbd69+04Kio=",
         "owner": "kevinher7",
         "repo": "t3code",
-        "rev": "a4741c3784cd767f8009c7d49d5712a218e822eb",
+        "rev": "976984f10b8d39dd16b9299b1a6fe413654d2fd7",
         "type": "github"
       },
       "original": {
