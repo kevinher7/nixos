@@ -28,10 +28,6 @@ in {
             source = ./hooks;
             recursive = true;
           };
-          "${home}/commands" = {
-            source = "${inputs.agent-toolkit}/commands";
-            recursive = true;
-          };
           "${home}/skills" = {
             inherit (config.home.file."${claudeDir}/skills") source recursive;
           };
@@ -48,7 +44,6 @@ in {
       hooksDir = ./hooks;
       inherit (cfg) skills;
       mutableSettings = false;
-      commandsDir = "${inputs.agent-toolkit}/commands";
       plugins = lib.mkIf cfg.work-toolkit.enable {
         work = "${inputs.agent-toolkit}/plugins/work";
       };
