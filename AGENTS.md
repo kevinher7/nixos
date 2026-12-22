@@ -23,4 +23,5 @@ All hosts are x86_64-linux except `kebee`, which is aarch64-darwin via nix-darwi
 - The configuration should be modular. New programs or features have to me modular in the same way.
 - Refactor using `git mv` to preserve history,
 - Avoid adding comments to the code. The configuration should explain itself without the need of comments.
+- Run `nix fmt` after changing Nix files and fix whatever statix or deadnix report.
 

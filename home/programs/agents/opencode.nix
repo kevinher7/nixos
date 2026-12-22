@@ -19,10 +19,6 @@ in {
       inherit (cfg) context;
       inherit (cfg) skills;
 
-      commands = {
-        nix-lint = builtins.readFile "${inputs.agent-toolkit}/commands/nix-lint.md";
-      };
-
       settings = {
         permission = {
           "*" = "ask";

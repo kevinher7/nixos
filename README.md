@@ -266,7 +266,7 @@ or plugins declared; the desktop app may add its own to the writable file.
 
 The [agent-toolkit](https://github.com/kevinher7/agent-toolkit) repository supplies
 reusable content through a pinned non-flake input. Its shared skills are installed
-for every enabled harness. Claude and OpenCode also get `/nix-lint`.
+for every enabled harness.
 `myPrograms.agents.work-toolkit.enable` installs the Claude-only work plugin on
 the macbook, exposing its namespaced commands, skills, and specialist agents.
 Update the `agent-toolkit` flake input and rebuild to deploy content changes.
